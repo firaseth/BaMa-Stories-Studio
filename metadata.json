@@ -1,0 +1,5 @@
+{
+  "name": "BaMa Stories Studio",
+  "description": "A professional AI-powered production suite for children's animated storytelling. BaMa Stories Studio automates the creation of SEO-optimized scripts, detailed storyboards, character design sheets, and production plans, specifically tailored for COPPA-compliant YouTube channels. Built with React, Tailwind CSS, and Gemini AI.",
+  "requestFramePermissions": []
+}
